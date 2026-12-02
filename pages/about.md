@@ -9,14 +9,24 @@ The _{{ app:project_name }}_ file offers a community-curated collection of richl
 
 ## Project development and maintenance
 
+### Current Working Group
+
 |name|role|
 |----|----|
 | Heidi Hopkins | Lead Curator |
-| Kevin P. Johnson\* | Founding Curator |
-| Vincent S. Smith\* | Founding Curator |
-| David C. Eades\* | Founding Species File Developer |
+| Michael Weingardt | Data Contributor |
+| José Luis Pereira | Facilitator |
+| Matt Yoder | Facilitator |
 
-_\* Now inactive._
+### Alumni
+
+|name|role|
+|----|----|
+| Kevin P. Johnson | Founding Curator |
+| Vincent S. Smith | Founding Curator |
+| Rich Flood | Facilitator |
+| Marilyn Beckman | Facilitator |
+| David C. Eades | Founding Species File Developer |
 
 - **Cite** this website: Hopkins, H., Psocodea Species File. [retrieval date]. <https://procodea.speciesfile.org>. See also [Terms of use](#terms-of-use).
 
